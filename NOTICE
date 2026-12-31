@@ -1,0 +1,10 @@
+Mila Communicator
+Copyright 2026 MILA GPT
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It uses, without copying them here:
+- cryptography (Apache-2.0 or BSD-3-Clause), installed from PyPI or your system
+- the Gemini API by Google, called with your own key and under Google's terms
+
+The picture of Mila and the names "Mila Communicator" and "MILA GPT" are trademarks of their owner. The license lets you use and change the code; your own version needs its own name and picture.

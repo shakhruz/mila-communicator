@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<meta name="theme-color" content="#f6f2ec" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#17131a" media="(prefers-color-scheme:dark)">
+<title>Mila Communicator</title><link rel="icon" href="/icon-192.png"><link rel="apple-touch-icon" href="/icon-180.png"><link rel="manifest" href="/manifest.json"><link rel="stylesheet" href="/kom.css"><script src="/menu.js" defer></script><script src="/kom.js" defer></script>
+</head>
+<body>
+<main id="kom" class="pokoj">
+  <header id="verh" hidden>
+    <nav id="ryad" data-aria="ryad"></nav>
+    <button id="k-menu" type="button" aria-haspopup="dialog" aria-expanded="false"><span data-t="menu"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+  </header>
+  <div id="plashka" role="status" hidden><span></span><button id="pl-da" class="mal" type="button"></button><button id="pl-net" type="button" data-aria="zakryt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <section id="kto"><div id="lico" data-s="net" aria-hidden="true"><img id="foto" alt="" src="/icon-512.png">
+    <svg viewBox="0 0 240 240"><circle class="krug" cx="120" cy="120" r="104"/><g class="glaz"><ellipse class="belok" cx="84" cy="108" rx="21" ry="25"/><circle class="zrach" cx="84" cy="110" r="10"/></g><g class="glaz"><ellipse class="belok" cx="156" cy="108" rx="21" ry="25"/><circle class="zrach" cx="156" cy="110" r="10"/></g><path class="brov" d="M64 74q20-10 38-2M138 72q18-8 38 2"/><path class="ulybka" d="M88 164q32 22 64 0"/><ellipse class="rot" cx="120" cy="168" rx="20" ry="3"/></svg>
+  </div><div><h1 id="imya">Mila Communicator</h1><p id="slovo" role="status"></p><p id="stroka" hidden></p></div><div id="sh-kn" class="stroka" hidden></div></section>
+  <section id="scena" hidden data-aria="video"><div id="video"></div><div class="stroka"><button id="v-krupno" class="mal" type="button" data-t="krupnee"></button><button id="v-ubrat" class="mal" type="button" data-t="ubrat"></button></div></section>
+  <section id="lenty" data-aria="razgovor"></section>
+  <section id="pusto" hidden><p data-t="pusto"></p><button id="k-pervyj" class="glav" type="button" data-t="dobavit"></button></section>
+  <footer id="niz" hidden>
+    <div id="tur" hidden></div>
+    <p id="google" data-t="google" hidden></p>
+    <form id="pismo"><button id="k-snimok" type="button" data-aria="snimok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg></button><input id="fajl" type="file" accept="image/*" hidden><label class="skryt" for="tekst" data-t="napisat"></label><textarea id="tekst" rows="1" maxlength="4000"></textarea><button id="k-otpravit" type="submit" data-aria="otpravit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button></form>
+    <div class="stroka"><button id="mik" class="mal" type="button" aria-pressed="false" hidden></button><button id="razgovor" type="button"></button></div>
+  </footer>
+  <section id="vhod" hidden><div id="v-okno" hidden><p id="v-chto"></p><a id="v-otkryt" class="glav"></a><p id="v-kak"></p><button id="v-kopir" class="mal" type="button"></button><p id="v-skop" role="status"></p></div><button id="palec" class="glav" type="button"></button><p id="v-beda" role="alert"></p></section>
+</main>
+<div id="ten" hidden></div>
+<div id="spisok" role="dialog" data-aria="menu" hidden></div>
+<aside id="blok" hidden><div class="bl-h"><button id="b-nazad" type="button" data-aria="nazad"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><h2 id="b-imya" tabindex="-1"></h2><button id="b-shire" type="button" aria-pressed="false" data-aria="shire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/></svg></button><button id="b-zakryt" type="button" data-aria="zakryt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div id="b-telo"></div></aside>
+<div id="okno" role="alertdialog" aria-modal="true" aria-labelledby="o-imya" hidden><div class="list"><h2 id="o-imya"></h2><div id="o-telo"></div><div class="stroka"><button id="o-net" type="button"></button><button id="o-da" class="glav" type="button"></button></div></div></div>
+</body>
+</html>
