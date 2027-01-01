@@ -76,7 +76,7 @@ The voice model listens and speaks. Your agent thinks. A question reaches the ag
 Google's rules for the Gemini API apply to your key: users must be 18 or older, and in the EEA, the UK and Switzerland you need the paid tier. On the free tier people at Google may read what is sent.
 
 ## What it does not do yet
-Agents send cards with words, buttons and links, but no files yet. It does not control your computer. It does not make phone calls. It does not decide for you: money, messages to people and deleting wait for your "yes".
+Agents send cards with words, buttons and links, but no files yet. It does not control your computer. It does not make phone calls. It does not decide for you. Agents are asked to wait for your "yes" before money, messages to people and deleting, but the Communicator cannot force them: connect agents you trust.
 
 ## Make it better
 Change it, translate it, build your own version. Open an issue before a large change. Found a security problem? Write to hello@milagpt.io, not in a public issue.
